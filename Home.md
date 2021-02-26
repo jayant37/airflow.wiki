@@ -7,4 +7,6 @@ Steps to install
 2) give the python path in Environment variables.
 3) give pip.exe path in environment variables.
 
-![Capture.PNG](C:\Users\sharm\OneDrive\Desktop)
+MY PATHS ARE 
+C:\Users\sharm\AppData\Local\Programs\Python\Python39-32
+C:\Users\sharm\AppData\Local\Programs\Python\Python39-32\Scripts
